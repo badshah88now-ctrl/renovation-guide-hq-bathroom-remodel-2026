@@ -1,0 +1,1 @@
+# renovation-guide-hq-bathroom-remodel-2026
